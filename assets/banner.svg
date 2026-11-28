@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" fill="none" role="img" aria-label="Ahmed Ahmed Abdelhadi — Applied AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#05080F"/>
+      <stop offset="0.55" stop-color="#0A111E"/>
+      <stop offset="1" stop-color="#0B0A1A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="0.55" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="80" y1="150" x2="780" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.7" stop-color="#E2E8F0"/>
+      <stop offset="1" stop-color="#C7D2FE"/>
+    </linearGradient>
+    <linearGradient id="mono" x1="1000" y1="130" x2="1110" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="930" y1="70" x2="1180" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="0.6" stop-color="#6366F1" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#06B6D4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" fill="#243044" opacity="0.55"/>
+    </pattern>
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <filter id="monoGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="380" fill="url(#bg)"/>
+  <rect width="1280" height="380" fill="url(#dots)"/>
+  <circle cx="1060" cy="40" r="330" fill="url(#cyanHalo)" opacity="0.55"/>
+  <circle cx="1160" cy="330" r="300" fill="url(#violetHalo)" opacity="0.6"/>
+  <circle cx="60" cy="380" r="320" fill="#4F46E5" opacity="0.16" filter="url(#softBlur)"/>
+  <rect x="0" y="0" width="1280" height="1" fill="url(#accent)" opacity="0.55"/>
+
+  <!-- left text block -->
+  <g font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="80" y="112" fill="#22D3EE" font-size="14" font-weight="700" letter-spacing="7">APPLIED AI ENGINEER</text>
+
+    <text x="78" y="190" fill="url(#nameGrad)" font-size="54" font-weight="800" letter-spacing="-0.5" textLength="690" lengthAdjust="spacingAndGlyphs">Ahmed Ahmed Abdelhadi</text>
+
+    <rect x="80" y="214" width="104" height="4" rx="2" fill="url(#accent)"/>
+
+    <text x="80" y="266" fill="#94A3B8" font-size="21" font-weight="500" letter-spacing="0.2">LLMs · Agents · Inference · Computer Vision</text>
+
+    <text x="80" y="323" font-size="15" font-weight="500" fill="#64748B">
+      <tspan fill="#22D3EE">●</tspan><tspan dx="10">Telecom Egypt</tspan>
+      <tspan dx="20" fill="#334155">/</tspan>
+      <tspan dx="20" fill="#A855F7">●</tspan><tspan dx="10">Co-founder @ Remetico</tspan>
+      <tspan dx="20" fill="#334155">/</tspan>
+      <tspan dx="20">Cairo, Egypt</tspan>
+    </text>
+  </g>
+
+  <!-- monogram -->
+  <g>
+    <circle cx="1050" cy="190" r="150" stroke="#1E293B" stroke-width="1" stroke-dasharray="2 8" opacity="0.9">
+      <animateTransform attributeName="transform" type="rotate" from="0 1050 190" to="360 1050 190" dur="60s" repeatCount="indefinite"/>
+    </circle>
+
+    <path d="M 1050 44 A 146 146 0 0 1 1196 190" stroke="url(#ring)" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+    <path d="M 1050 336 A 146 146 0 0 1 904 190" stroke="url(#ring)" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+
+    <circle cx="1050" cy="190" r="118" stroke="url(#ring)" stroke-width="1.4" opacity="0.55"/>
+    <circle cx="1050" cy="190" r="106" fill="#080D16" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="1050" cy="190" r="100" fill="url(#coreGlow)"/>
+
+    <text x="1050" y="218" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="1" fill="url(#mono)" filter="url(#monoGlow)">AA</text>
+
+    <!-- orbit nodes -->
+    <g>
+      <circle cx="1196" cy="190" r="5" fill="#22D3EE"/>
+      <circle cx="1196" cy="190" r="10" fill="#22D3EE" opacity="0.18">
+        <animate attributeName="r" values="8;16;8" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.28;0;0.28" dur="4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g>
+      <circle cx="1050" cy="44" r="4" fill="#A855F7"/>
+      <circle cx="1050" cy="44" r="9" fill="#A855F7" opacity="0.15">
+        <animate attributeName="r" values="7;14;7" dur="5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.25;0;0.25" dur="5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <circle cx="904" cy="190" r="3.5" fill="#6366F1" opacity="0.9"/>
+
+    <!-- small satellite ticks -->
+    <g stroke="#334155" stroke-width="1">
+      <path d="M 1222 190 h 18" opacity="0.7"/>
+      <path d="M 860 190 h -18" opacity="0.7"/>
+      <path d="M 1050 -18 v 14" opacity="0.5"/>
+      <path d="M 1050 398 v -14" opacity="0.5"/>
+    </g>
+  </g>
+
+  <!-- bottom hairline -->
+  <rect x="0" y="379" width="1280" height="1" fill="url(#accent)" opacity="0.22"/>
+</svg>
